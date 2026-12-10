@@ -71,7 +71,7 @@ public class MultiplayerScreenOpen {
 
             for (GuiEventListener child : children) {
                 if (!(child instanceof AbstractWidget w)) continue;
-                if (!w.visible) continue;
+                if (!w.isVisible()) continue;
 
                 int wx = w.getX();
                 int wy = w.getY();

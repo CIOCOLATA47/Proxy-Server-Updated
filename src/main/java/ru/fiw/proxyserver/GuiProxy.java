@@ -351,14 +351,8 @@ public class GuiProxy extends Screen {
     }
 
     @Override
-    public void extractRenderState(
-            GuiGraphicsExtractor ctx,
-            int mouseX,
-            int mouseY,
-            float delta
-    ) {
-
-        super.extractRenderState(ctx, mouseX, mouseY, delta);
+    public void extractRenderState(GuiGraphicsExtractor ctx) {
+        super.extractRenderState(ctx);
 
         ctx.centeredText(
                 font,
@@ -372,8 +366,8 @@ public class GuiProxy extends Screen {
                 !msg.isEmpty()
                         ? msg
                         : (testPing.state != null
-                           ? testPing.state
-                           : "");
+                        ? testPing.state
+                        : "");
 
         if (!status.isEmpty()) {
             ctx.text(
